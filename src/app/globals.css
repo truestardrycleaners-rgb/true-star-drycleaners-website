@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+:root {
+  /* Sampled directly from official True Star Dry Cleaners logo */
+  --brand-red: #d72a24;
+  --brand-red-dark: #b01e19;
+  --brand-red-soft: #f9eceb;
+  --brand-gold: #c8a156;
+
+  /* Neutrals */
+  --brand-black: #151515;
+  --brand-charcoal: #242424;
+  --background: #ffffff;
+  --background-soft: #f8f7f5;
+  --background-warm: #f4f1ee;
+
+  /* Typography */
+  --text-primary: #171717;
+  --text-secondary: #595959;
+  --text-muted: #737373;
+
+  /* Borders & Semantic */
+  --border: #e8e5e2;
+  --border-dark: #cfcac5;
+  --success: #246b45;
+  --error: #b42336;
+  --warning: #8a5a00;
+}
+
+@theme inline {
+  --color-brand-red: var(--brand-red);
+  --color-brand-red-dark: var(--brand-red-dark);
+  --color-brand-red-soft: var(--brand-red-soft);
+  --color-brand-gold: var(--brand-gold);
+  --color-brand-black: var(--brand-black);
+  --color-brand-charcoal: var(--brand-charcoal);
+  --color-surface: var(--background);
+  --color-surface-soft: var(--background-soft);
+  --color-surface-warm: var(--background-warm);
+  --color-ink: var(--text-primary);
+  --color-ink-secondary: var(--text-secondary);
+  --color-ink-muted: var(--text-muted);
+  --color-line: var(--border);
+  --color-line-dark: var(--border-dark);
+  --color-success: var(--success);
+  --color-error: var(--error);
+  --color-warning: var(--warning);
+  --font-sans: var(--font-inter), "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-manrope), "Manrope", ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: light;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+}
+
+:focus-visible {
+  outline: 2px solid var(--brand-red);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.safe-pb {
+  padding-bottom: calc(0.65rem + env(safe-area-inset-bottom, 0px));
+}
