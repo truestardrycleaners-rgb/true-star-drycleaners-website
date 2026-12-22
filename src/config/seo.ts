@@ -9,5 +9,7 @@ export const seoConfig = {
   locale: "en_IN",
   gaMeasurementId: process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || "",
   gtmId: process.env.NEXT_PUBLIC_GTM_ID || "",
-  googleSiteVerification: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION || "",
+  googleSiteVerification:
+    process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION ||
+    "FLThtE27HQwePNCxcGxVJtQstT9T4AAZ3Z5VbUhqlh4",
 } as const;
